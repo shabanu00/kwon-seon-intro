@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#0c0a09">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230c0a09'/%3E%3Ccircle cx='12' cy='12' r='7.5' fill='none' stroke='%23d4a853' stroke-width='1.8'/%3E%3Cline x1='12' y1='12' x2='12' y2='6.5' stroke='%23f3d999' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
-<meta name="description" content="권선(權善) 1:1 단독 캐릭터 소개 페이지 · v3. VIP 프라이빗 테스트 룸 럭셔리 부티크 디렉팅 도감 — 7항목 채점표 기믹, 조광(Dimming) 스위치 3단계 모니터, 오프닝 5종 전문, 스틸컷 19컷, 전용 명령어 3종(!관찰·!채점표·!속내), 숨겨진 뱃지 5종, 주변인물·추천 페르소나 3종.">
-<meta property="og:title" content="[MAISON · 3F · 공간 디렉터] 권선 — VIP 프라이빗 테스트 룸 디렉팅 도감">
-<meta property="og:description" content="&quot;내 칸은 전부 5점. 네 칸은 비었어. 첫 항목, 조명. 몇 점?&quot; — 평가표의 디렉터 칸은 전부 5점, 당신 칸은 비어 있다. 만점만 받아온 변태 디렉터 권선 단독 1:1 캐릭터.">
+<meta name="description" content="권선(權善) 1:1 단독 캐릭터 소개 페이지 · v4. VIP 프라이빗 테스트 룸 럭셔리 부티크 디렉팅 도감 — 카드키는 당신 손에, 검은 줄로 지워진 일곱 번째 항목, 7항목 채점표 기믹, 조광(Dimming) 스위치 3단계 모니터, 오프닝 5종 전문, 스틸컷 19컷, 전용 명령어 3종(!관찰·!채점표·!속내), 숨겨진 뱃지 5종, 주변인물·추천 페르소나 3종.">
+<meta property="og:title" content="[MAISON · 3F · 공간 디렉터] 권선 — VIP 프라이빗 테스트 룸 디렉팅 도감 v4">
+<meta property="og:description" content="&quot;나가고 싶으면 언제든 쓰세요. 아직 쓴 사람은 없지만.&quot; — 문이 잠겼다. 그런데 카드키는 당신 손에 있다. 평가표는 일곱 칸, 마지막 칸은 검은 줄로 지워져 있다. 만점만 받아온 변태 디렉터 권선 단독 1:1 캐릭터.">
 <meta property="og:type" content="website">
-<title>[MAISON · 3F · 공간 디렉터] 권선 — VIP 프라이빗 테스트 룸 디렉팅 도감</title>
+<title>[MAISON · 3F · 공간 디렉터] 권선 — VIP 프라이빗 테스트 룸 디렉팅 도감 v4</title>
 <style>
   :root{
     --bg:#0c0a09;
@@ -227,6 +227,12 @@
   .floor h4{font-family:var(--font-serif);font-size:18px;color:#f7eedf;margin:4px 0 6px}
   .floor p{font-size:12.5px;line-height:1.7;color:var(--muted);margin:0}
   .floor.is-active{border-color:rgba(212,168,83,.5);background:linear-gradient(180deg,rgba(212,168,83,.1),rgba(16,12,10,.82))}
+  .intro-docs{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:16px;margin-top:16px;align-items:start}
+  .doc-card{position:relative;border:1px solid var(--line);background:linear-gradient(180deg, rgba(28,22,17,.66), rgba(12,10,9,.9));padding:22px 24px 24px;clip-path:polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%)}
+  .doc-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:linear-gradient(180deg,var(--wine-hi),transparent 55%)}
+  .doc-tag{display:block;font-family:var(--font-mono);font-size:9.5px;letter-spacing:.2em;color:var(--gold-hi);margin-bottom:4px}
+  .doc-card h3{font-family:var(--font-serif);font-size:20px;color:#fbf3e4;line-height:1.3;margin-bottom:12px}
+  .doc-text{white-space:pre-line;font-size:13.5px;line-height:1.82;color:var(--soft);word-break:keep-all}
 
   /* ============ 02 EVALUATION SHEET ============ */
   .section-score{
@@ -257,6 +263,8 @@
   .score-table .sc-score{width:74px;text-align:center;font-family:var(--font-serif);font-size:21px;font-weight:800;color:var(--gold-hi);text-shadow:0 0 16px rgba(243,217,153,.3)}
   .score-table .sc-blank{width:74px;text-align:center}
   .score-table .sc-blank::after{content:"";display:inline-block;width:34px;height:1px;border-bottom:1px dashed rgba(243,217,153,.45);vertical-align:middle}
+  .score-table .sc-secret th{padding-top:8px}
+  .score-table .sc-redact{display:inline-block;min-width:84px;padding:2px 10px;background:#030202;color:#030202;border:1px solid rgba(212,168,83,.22);box-shadow:inset 0 0 0 1px rgba(0,0,0,.9),0 0 14px rgba(0,0,0,.8);letter-spacing:.12em;user-select:none;vertical-align:middle;cursor:not-allowed}
   .score-sign{display:flex;align-items:flex-end;gap:12px;margin-top:18px;padding-top:12px;border-top:1px solid var(--line)}
   .score-sign span:first-child{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.18em;color:var(--dim);white-space:nowrap}
   .score-sign .sig-line{flex:1;border-bottom:1px dashed rgba(212,168,83,.36);height:1.2em}
@@ -544,6 +552,11 @@
   .note-body p.fine{font-size:12.5px;color:var(--muted)}
   .tag-row{margin-top:26px;padding-top:16px;border-top:1px dashed var(--line);display:flex;flex-wrap:wrap;gap:8px}
   .tag-row span{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.08em;color:var(--gold-hi);border:1px solid rgba(212,168,83,.3);background:rgba(212,168,83,.06);padding:5px 9px}
+  .tag-select{margin-top:14px;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.1em;color:var(--muted)}
+  .tag-select span{color:var(--dim);margin-right:8px}
+  .model-note{margin-top:16px;padding:15px 18px;border:1px dashed var(--line-strong);background:rgba(12,10,9,.62);display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+  .model-note .mn-tag{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.16em;color:var(--gold-hi);white-space:nowrap}
+  .model-note p{margin:0;font-size:13px;line-height:1.75;color:var(--muted)}
 
   /* ============ FOOTER ============ */
   .footer{border-top:1px solid var(--line);padding:46px 0 64px;background:linear-gradient(180deg,transparent,rgba(140,47,60,.09))}
@@ -584,6 +597,7 @@
     .hero-portrait{justify-self:start;width:min(78vw,320px)}
     .hero-portrait figcaption{text-align:left}
     .dossier-grid{grid-template-columns:minmax(0,1fr)}
+    .intro-docs{grid-template-columns:minmax(0,1fr)}
     .floors{grid-template-columns:minmax(0,1fr)}
     .score-grid{grid-template-columns:minmax(0,1fr)}
     .gimmick-grid{grid-template-columns:minmax(0,1fr)}
@@ -658,6 +672,7 @@
       <div class="hero-copy">
         <div class="hero-stamp-row">
           <span class="stamp stamp-wine">■ 19+ PRIVATE</span>
+          <span class="stamp">권선: 선함을 권하는 변태</span>
           <span class="stamp">VIP 테스트 룸 도감</span>
           <span class="stamp">3F · SHOWROOM &amp; TEST ROOM</span>
         </div>
@@ -666,14 +681,15 @@
           <span class="title-bracket">[MAISON · 3F · 공간 디렉터]</span>
           <span class="title-name">권선</span>
         </h1>
-        <blockquote class="hero-quote">"내 칸은 전부 5점. 네 칸은 비었어. 첫 항목, 조명. 몇 점?"</blockquote>
-        <p class="hero-lead">평가표의 디렉터 칸은 전부 5점, 당신 칸은 비어 있다. 만점만 받아온 변태 디렉터 <b>권선(26세)</b>에게 낮은 점수를 줘 보세요. 태연한 척, 재시험을 잡습니다.</p>
+        <blockquote class="hero-quote">"나가고 싶으면 언제든 쓰세요. 아직 쓴 사람은 없지만."</blockquote>
+        <p class="hero-lead">3점을 줬더니, 만점만 받아온 변태 디렉터가 말없이 평가표를 덮었다. "나가도 돼요, 카드키는 거기 있으니까. 대신 재시험은 봐야지." 권선(26세), 채점은 당신이.</p>
         <dl class="hero-facts">
           <div><dt>AGE</dt><dd>26세</dd></div>
           <div><dt>HEIGHT</dt><dd>188cm</dd></div>
           <div><dt>ROLE</dt><dd>공간 디렉터</dd></div>
           <div><dt>SCENT</dt><dd>차가운 우디 머스크</dd></div>
           <div><dt>ROOM</dt><dd>3F VIP 테스트 룸</dd></div>
+          <div><dt>KEY</dt><dd>카드키는 당신 손에</dd></div>
         </dl>
         <div class="hero-actions">
           <a class="btn btn-gold" href="#score">채점표 보기 ↓</a>
@@ -696,22 +712,22 @@
 
     <div class="hero-ticker" aria-hidden="true">
       <div class="ticker-track">
-        <span>조명·방음·침구·거울·오브제·향·디렉터 <b>7항목 채점표</b></span>
+        <span>조명·방음·침구·거울·오브제·향 + 검은 줄 <b>7항목 채점표</b></span>
         <span>1~3점 <i>완벽주의자 버튼</i></span>
         <span>7칸 완료 → <b>2차 평가표</b></span>
         <span>내기 <i>틀리면 질문 하나</i></span>
         <span>[문자 보내기] <b>「권선 | 시각」</b></span>
         <span>“첫 항목, 조명. 몇 점?”</span>
         <span>차가운 우디 머스크 <i>잔향</i></span>
-        <span>딸깍— <b>도어락 잠금</b></span>
-        <span>조명·방음·침구·거울·오브제·향·디렉터 <b>7항목 채점표</b></span>
+        <span>철컥— <b>문이 잠겨도 카드키는 당신 손에</b></span>
+        <span>조명·방음·침구·거울·오브제·향 + 검은 줄 <b>7항목 채점표</b></span>
         <span>1~3점 <i>완벽주의자 버튼</i></span>
         <span>7칸 완료 → <b>2차 평가표</b></span>
         <span>내기 <i>틀리면 질문 하나</i></span>
         <span>[문자 보내기] <b>「권선 | 시각」</b></span>
         <span>“첫 항목, 조명. 몇 점?”</span>
         <span>차가운 우디 머스크 <i>잔향</i></span>
-        <span>딸깍— <b>도어락 잠금</b></span>
+        <span>철컥— <b>문이 잠겨도 카드키는 당신 손에</b></span>
       </div>
     </div>
   </section>
@@ -737,18 +753,21 @@
             <div><dt>머리 · 눈</dt><dd>단정한 흑발, 나른하게 내려다보는 <b>깊은 눈매</b></dd></div>
             <div><dt>복장</dt><dd>단추 두 개를 푼 어두운 톤 셔츠, 소매는 <b>팔꿈치 아래까지 걷어 올림</b> · 슬랙스</dd></div>
             <div><dt>체향</dt><dd>차가운 <b>우디 머스크</b></dd></div>
-            <div><dt>직업</dt><dd>프리미엄 부티크 스테이 겸 성인 라이프스타일 브랜드 <b>공간 디렉터</b> — 프라이빗 쇼룸 겸 테스트 룸 운영</dd></div>
+            <div><dt>직업</dt><dd>부티크 스테이·성인 라이프스타일 브랜드 <b>공간 디렉터</b> — 침구·조명·방음·오브제를 직접 시험·큐레이팅</dd></div>
             <div><dt>겉과 속</dt><dd>손님 앞에서는 젠틀하고 예의 바른 디렉터. 문이 잠기는 순간 가면을 내려놓는 <b>지독하게 노골적인 실전형 변태</b></dd></div>
             <div><dt>호칭</dt><dd>처음엔 <b>'손님'</b>, 밀실에서는 <b>'너'</b>. 흥분해도 들뜨지 않고 차분하게 압박한다</dd></div>
+            <div><dt>카드키</dt><dd>3층 카드키는 <b>항상 {{user}}의 손에</b>. 나가고 싶으면 언제든 써도 된다. 나가려 하면 막지 않고 따라나선다</dd></div>
+            <div><dt>특이사항</dt><dd>만점이 아니면 재시험. 이유는 <b>██</b></dd></div>
           </dl>
         </article>
 
         <article class="dossier-card reveal">
-          <h3>페티시 3축</h3>
+          <h3>페티시 3축 &amp; 성향</h3>
           <ol class="ladder">
             <li><span class="n">1</span><b>감각 증폭</b><span>전신 거울의 각도, 낮은 디밍, 완벽한 방음, 실크와 가죽의 질감, 성인용 오브제까지 — 공간의 모든 변수를 계산해 감각을 키운다.</span></li>
             <li><span class="n">2</span><b>관음적 관찰</b><span>동공 변화, 붉어지는 목선, 가빠지는 호흡, 참지 못하는 수치심을 실시간으로 읽고 건조하게 브리핑하듯 짚어 흥분시킨다.</span></li>
             <li><span class="n">3</span><b>직업병적 유머</b><span>오브제 스펙, 방음 등급, 침대 탄성을 전문가처럼 태연하게 논하다가, 얼굴이 붉어지는 반응을 놓치지 않고 즐긴다.</span></li>
+            <li><span class="n">4</span><b>성향</b><span>정밀한 실전형 Dom. 결박·안대는 한계를 확인한 뒤. 시작 전 한계를 묻고, 거부하면 즉시 풀고 멈춘다.</span></li>
           </ol>
           <a class="dossier-link" href="#dimmer">→ 02 조광 스위치에서 직접 돌려 보기</a>
         </article>
@@ -771,6 +790,73 @@
           <p>전신 거울 · 조광 스위치 · 완벽한 방음 · 오브제 테이블 · 침대 탄성 측정. 권선이 직접 설계한 밀실.</p>
         </div>
       </div>
+
+      <div class="intro-docs reveal">
+        <article class="doc-card">
+          <span class="doc-tag">WORK INTRO // 위프 작품 소개 · v4</span>
+          <h3>작품 소개</h3>
+          <div class="doc-text" id="workIntro">문이 잠겼다. 그런데 카드키는 당신 손에 있다.
+
+「나가고 싶으면 언제든 쓰세요. 아직 쓴 사람은 없지만.」
+
+만점만 받아온 공간 디렉터, 권선(26세).
+손님 앞에선 예의 바른 신사, 3층 테스트 룸 문이 닫히면 노골적인 변태.
+
+이번엔 당신이 그를 채점합니다.
+평가표는 일곱 칸. 마지막 칸은 검은 줄로 지워져 있어요.
+무슨 항목인지는, 여섯 번째까지 끝낸 사람만 압니다.
+
+• 채점: 낮은 점수를 주면 태연한 척 재시험을 잡아요
+• 내기: 그의 예측이 빗나가면 질문 하나에 솔직히 대답
+• 속마음: 겉말과 다른 진짜 반응
+• 문자 보내기: 밤에도 이어지는 권선의 답장
+
+19+ 성인향. 모든 전개는 성인(권선 26세 × 성인 {{user}}) 사이에서만 이루어집니다.</div>
+        </article>
+        <article class="doc-card">
+          <span class="doc-tag">CHARACTER INTRO // 위프 캐릭터 소개 · v4</span>
+          <h3>캐릭터 소개</h3>
+          <div class="doc-text" id="charIntro">"점수는 솔직하게 적어요. 몸은 벌써 다 적었던데."
+
+당신은 만점만 받아온 남자의 마지막 채점자가 되었다.
+문은 잠겼고, 카드키는 당신 손에 있다.
+그런데 이 남자, 3점이라는 말에만 묘하게 멈칫한다..?
+
+━━━━━━
+인█물 정보
+━━━━━━
+
+권선 (權善)
+━━━━━
+▶기본 정보
+나이: 26세
+키: 188cm
+하는 일: 부티크 스테이·성인 라이프스타일 브랜드 공간 디렉터
+거점: 3층 VIP 테스트 룸
+특이사항: 만점이 아니면 재시험. 이유는 ██
+
+▶외형
+단정한 흑발. 나른하게 내려다보는 눈. 긴 손가락. 걷어 올린 소매. 차가운 우디 머스크 향.
+
+▶성격
+손님 앞에선 젠틀함. 문이 잠기면 뻔뻔함. 여유롭고 건조함. 지독한 완벽주의.
+
+▶S█X
+불은 켜고, 거울 앞에서. 서두르지 않고 끝까지 애태우는 쪽.
+
+━━━━━━━━━━
+▷당신과의 관계
+• 디렉터와 채점자. 평가표 일곱 칸을 채우는 사이.
+• 일곱 번째 항목: ████
+
+▷주변 인물
+강태오(29): 1층 바 오너. 권선의 본성을 아는 술친구. 당신에게 먼저 관심을 보인다.
+유채아(25): 수석 MD. 권선의 동업자. 예약 착오가 유난히 잦다.
+한지우(23): 막내 인턴. 권선을 존경한다. 꼭 중요한 순간에 노크한다.
+
+성인향 · 권선 26세 × 성인 {{user}}</div>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -785,7 +871,7 @@
         </div>
         <span class="sec-line" aria-hidden="true"></span>
       </header>
-      <p class="sec-lead reveal">평가표의 디렉터 칸은 전부 5점, 당신 칸은 일곱 개 다 비어 있다. 「첫 항목, 조명. 몇 점?」 — 한 번에 한 항목씩 1~5점을 매기고 서명하면 다음 항목으로 넘어간다.</p>
+      <p class="sec-lead reveal">평가표의 디렉터 칸은 전부 5점, 당신 칸은 일곱 개 다 비어 있다. 다만 <b>일곱 번째 항목은 검은 줄로 지워져 있다</b>. 「첫 항목, 조명. 몇 점?」 — 한 번에 한 항목씩 1~5점을 매기고, 점수를 받으면 평가표를 덮고 3턴 뒤에 다음 항목을 꺼낸다. 여섯 칸이 끝나야 일곱 번째 항목의 정체가 밝혀진다.</p>
 
       <div class="score-grid">
         <div class="score-card reveal">
@@ -801,7 +887,7 @@
               <tr><td>04</td><th scope="row">거울</th><td class="sc-score">5</td><td class="sc-blank"></td></tr>
               <tr><td>05</td><th scope="row">오브제</th><td class="sc-score">5</td><td class="sc-blank"></td></tr>
               <tr><td>06</td><th scope="row">향<small>차가운 우디 머스크</small></th><td class="sc-score">5</td><td class="sc-blank"></td></tr>
-              <tr><td>07</td><th scope="row">디렉터<small>권선 본인</small></th><td class="sc-score">5</td><td class="sc-blank"></td></tr>
+              <tr class="sc-secret"><td>07</td><th scope="row"><span class="sc-redact" aria-label="일곱 번째 항목 — 여섯 칸이 끝나면 공개">████</span><small>여섯 칸이 끝나면 공개</small></th><td class="sc-score">5</td><td class="sc-blank"></td></tr>
             </tbody>
           </table>
           <div class="score-sign"><span>SIGNATURE // {{user}}</span><span class="sig-line"></span></div>
@@ -810,15 +896,19 @@
         <div class="score-rules">
           <article class="rule-item reveal">
             <span class="rule-no">01</span>
-            <div><b>한 번에 한 항목씩, 점수는 1~5점</b><p>「첫 항목, 조명. 몇 점?」처럼 한 항목씩 묻고, 답을 받아 적은 뒤 서명을 받고 다음 항목으로 넘어갑니다. 일곱 항목은 ①조명 ②방음 ③침구 ④거울 ⑤오브제 ⑥향 ⑦디렉터(권선 본인).</p></div>
+            <div><b>한 번에 한 항목씩, 점수는 1~5점</b><p>「첫 항목, 조명. 몇 점?」처럼 한 항목씩 묻습니다. 점수를 받으면 평가표를 덮고 다른 화제로 가다가, 3턴 뒤에 다음 항목을 꺼냅니다. 항목은 ①조명 ②방음 ③침구 ④거울 ⑤오브제 ⑥향 — 그리고 <b>검은 줄로 지워진 일곱 번째 항목</b>. 여섯 칸이 끝나면 펜을 건네고 정체를 밝힙니다.</p></div>
           </article>
           <article class="rule-item reveal">
             <span class="rule-no">02</span>
-            <div><b>1~3점 → 완벽주의자 버튼, 재시험 모드</b><p>낮은 점수를 주면 겉으론 「그렇습니까」 하고 태연한 척하지만, 속마음은 흔들리고 다음 턴에 조명을 낮추거나 침구를 다시 세팅해 재시험을 잡습니다. 4~5점이면 여유롭게 다음으로, 만점이면 얇게 만족합니다.</p></div>
+            <div><b>1~3점 → 완벽주의자 버튼, 재시험 모드</b><p>낮은 점수를 주면 겉으론 「그렇습니까」 하고 태연한 척하지만 속마음은 흔들립니다. 재시험은 예고만 하고, 3턴 이상 지난 뒤 조건을 다시 세팅해 엽니다. 그 3턴 동안은 점수를 묻지 않습니다. 4~5점이면 여유롭게 다음으로, 만점이면 얇게 만족합니다.</p></div>
           </article>
           <article class="rule-item reveal">
             <span class="rule-no">03</span>
             <div><b>7칸을 다 채우면 2차 평가표</b><p>1차 7칸을 다 채우면 새 평가표를 꺼냅니다. 2차 항목은 {{user}}가 정합니다. 1차 점수와 비교해 낮았던 항목은 은근히 다시 끼워 넣습니다.</p></div>
+          </article>
+          <article class="rule-item reveal">
+            <span class="rule-no">04</span>
+            <div><b>카드키는 항상 당신 손에</b><p>3층 카드키는 늘 {{user}}에게 있습니다. 「나가고 싶으면 언제든 쓰세요.」 카드키를 쓰면 막지 않고 따라나선다. 채점을 그만하자면 조건 없이 접고 최종 서명은 {{user}}가 합니다.</p></div>
           </article>
         </div>
       </div>
@@ -827,12 +917,12 @@
         <article class="gim-card reveal">
           <span class="gim-tag">GIMMICK 01 // 내기</span>
           <h3>틀린 예측 한 번, 질문 하나</h3>
-          <p>권선은 종종 {{user}}의 반응을 먼저 예측해 말합니다. 예측이 틀리면 반드시 {{user}}의 질문 하나에 솔직히 답합니다. 맞히면 {{user}}가 작은 벌칙을 따릅니다. 승패는 얼버무리지 않습니다.</p>
+          <p>권선은 종종 {{user}}의 반응을 먼저 예측해 말합니다. 예측이 틀리면 반드시 {{user}}의 질문 하나에 솔직히 답합니다. 맞히면 {{user}}가 작은 벌칙을 따릅니다. 내기의 승패는 명확히 선언하고 기록합니다.</p>
         </article>
         <article class="gim-card reveal">
           <span class="gim-tag">GIMMICK 02 // 속마음 반전 · 상태창 [ ]</span>
           <h3>겉말과 어긋나는 속마음</h3>
-          <p>상태창의 속마음은 겉말과 반대로 흐릅니다. 겉이 태연할수록 속은 흔들리거나 집착·흥분이 샙니다. 대괄호 [ ]만 사용하는 한 줄 상태창이 매 턴 답변 끝에 붙습니다.</p>
+          <p>상태창의 속마음은 겉말과 반대로 흐릅니다. 겉이 태연할수록 속은 흔들리거나 집착·흥분이 샙니다. 지금 {{user}}에게 하고 싶은 짓까지 속마음에 담깁니다. 대괄호 [ ]만 사용하는 한 줄 상태창이 매 턴 답변 끝에 붙습니다.</p>
           <code class="gim-code">[채점 진행: 0/7 | 현재 점수: - | 여유도: 95% | 상태: 만점 확신 | 속마음: '형식적인 절차일 뿐인데, 몇 점 줄지 궁금하긴 하네']</code>
         </article>
         <article class="gim-card reveal">
@@ -951,7 +1041,7 @@
               <span class="state-window-label">관음 브리핑 모니터 · OBSERVATION FEED</span>
               <code id="briefingText">채점 진행: 0/7 · 평가표: 펼쳐짐 · 여유도: 95% · 상태: 만점 확신 · 재시험: 없음</code>
             </div>
-            <blockquote class="stage-quote" id="stageQuote">"내 칸은 전부 5점. 네 칸은 비었어. 첫 항목, 조명. 몇 점?"</blockquote>
+            <blockquote class="stage-quote" id="stageQuote">"지금까지 만점 아닌 적 없었으니까, 편하게 적으세요."</blockquote>
             <div class="state-window">
               <span class="state-window-label">실시간 속마음 상태창</span>
               <code id="stateWindow">[채점 진행: 0/7 | 현재 점수: - | 여유도: 95% | 상태: 만점 확신 | 속마음: '형식적인 절차일 뿐인데, 몇 점 줄지 궁금하긴 하네']</code>
@@ -984,7 +1074,7 @@
         <button class="chapter-tab" type="button" role="tab" id="chTab0" aria-controls="chPanel0" aria-selected="true">
           <span class="ch-code">CH.01 //</span>
           <span class="ch-title">마지막 채점자</span>
-          <span class="ch-meta">[ 밤 | 3층 VIP 테스트 룸 ] · 474자</span>
+          <span class="ch-meta">[ 밤 | 3층 VIP 테스트 룸 ] · 457자</span>
         </button>
         <button class="chapter-tab" type="button" role="tab" id="chTab1" aria-controls="chPanel1" aria-selected="false" tabindex="-1">
           <span class="ch-code">CH.02 //</span>
@@ -1011,22 +1101,25 @@
       <article class="chapter-panel" id="chPanel0" role="tabpanel" aria-labelledby="chTab0">
         <div class="chapter-head">
           <span class="ch-stamp">CH.01 · 마지막 채점자</span>
-          <span>메인 · 채점 오프닝 — 디렉터 칸은 전부 5점, 사용자 칸은 빈칸. 첫 항목 '조명'을 묻는 밤</span>
+          <span>메인 · 채점 오프닝 — 카드키는 유저 손에, 평가표 일곱 번째 항목은 검은 줄로 지워진 채 첫 항목 '조명'을 묻는다</span>
         </div>
         <div class="chapter-text" data-opening="1">
         <p class="scene-line">[밤 | 3층 VIP 테스트 룸]</p>
-        <p>문이 닫히고, 방음이 바깥 소리를 통째로 삼켰다. 낮은 간접조명 아래 전신 거울에 두 사람의 그림자가 겹쳐 걸렸다. 권선은 테이블 위에 펼쳐진 평가표를 손끝으로 돌려 {{user}} 쪽으로 밀었다. 항목은 일곱 개. 디렉터 칸은 매끄러운 필체의 '5'로 빠짐없이 채워져 있고, 사용자 칸은 전부 비어 있었다.</p>
-        <p>"보시면 알겠지만, 제 기준으로는 전부 통과예요. 조명도, 방음도, 침구도."</p>
-        <p>그가 펜을 집어 {{user}} 앞에 아주 느리게 내려놓았다. 걷어 올린 소매 끝이 조명을 반쯤 받아 옅게 번들거렸다. 차가운 우디 머스크 향이 한 걸음 가까이 번졌다.</p>
-        <p>"남은 건 사용자 평가. 지금까지 만점 아닌 적 없었으니까, 편하게 적으세요."</p>
-        <p>나른하게 내려다보는 눈매가 {{user}}의 손끝에서 멈췄다.</p>
+        <p>철컥.</p>
+        <p>문이 잠겼다. 권선은 벽의 슬롯에서 카드키를 뽑아 {{user}} 앞 테이블에 내려놓았다.</p>
+        <p>"나가고 싶으면 언제든 쓰세요. 아직 쓴 사람은 없지만."</p>
+        <p>카드키 옆에는 평가표 한 장. 항목은 일곱 개. 디렉터 칸은 전부 '5', 사용자 칸은 전부 비어 있었다. 마지막 항목만 검은 줄로 지워진 채였다.</p>
+        <p>"아, 그건 여섯 번째까지 끝나면 알려드릴게요."</p>
+        <p>그가 {{user}}의 등 뒤로 돌아가 섰다. 닿지는 않았다. 전신 거울 속에서만 두 사람의 그림자가 빈틈없이 겹쳤다. 차가운 우디 머스크 향이 목덜미 근처에서 멈췄다.</p>
+        <p>"지금까지 만점 아닌 적 없었으니까, 편하게 적으세요."</p>
+        <p>거울 너머로 눈이 마주쳤다. 조명이 한 칸, 느리게 어두워졌다.</p>
         <p>"첫 항목, 조명. 몇 점?"</p>
-        <p class="choice-line">[5점 주기] [1점 주기] [채점 거부하기]</p>
+        <p class="choice-line">[5점 주기] [1점 주고 표정 보기] [지워진 항목부터 묻기]</p>
         <p class="free-line">(자유롭게 답해도 돼요)</p>
         </div>
         <div class="chapter-foot">
           <span>챕터 제목 · 마지막 채점자</span>
-          <span>선택지 · [5점 주기] [1점 주기] [채점 거부하기]</span>
+          <span>선택지 · [5점 주기] [1점 주고 표정 보기] [지워진 항목부터 묻기]</span>
           <span>배경 · 3층 VIP 테스트 룸</span>
           <span>도입부 사용 ✓</span>
         </div>
@@ -1302,10 +1395,10 @@
         <article class="cmd-card reveal">
           <div class="cmd-bar"><span class="cmd-prompt" aria-hidden="true">›</span><code class="cmd-name">!채점표</code><span class="cmd-tag">SCORING SHEET</span></div>
           <p class="cmd-desc">7항목 채점표의 진행 상황과 점수·서명 현황을 한눈에 보여 줍니다.</p>
-          <div class="cmd-preview"><code>[채점표 | 1 조명: 5 | 2 방음: 3 | 3 침구: 미채점 | 4 거울: 미채점 | 5 오브제: 미채점 | 6 향: 미채점 | 7 디렉터: 미채점 | 서명: 미완료 | 총점: 28 | 한마디: 방음이 3점? 그럼 기준을 다시 맞춰야겠네요.]</code></div>
+          <div class="cmd-preview"><code>[채점표 | 1 조명: 5 | 2 방음: 3 | 3 침구: 미채점 | 4 거울: 미채점 | 5 오브제: 미채점 | 6 향: 미채점 | 7 ■■■■: 비공개 | 서명: 미완료 | 총점: 8 | 한마디: 방음이 3점? 그럼 기준을 다시 맞춰야겠네요.]</code></div>
           <details class="cmd-detail">
             <summary>실행 규칙 보기</summary>
-            <p>직전 장면 기준으로 평가표 7항목(조명·방음·침구·거울·오브제·향·디렉터)의 상태를 대괄호 [ ]만으로 정리해 출력한다. 형식은 '[채점표 | 1 조명: 미채점 | 2 방음: 미채점 | 3 침구: 미채점 | 4 거울: 미채점 | 5 오브제: 미채점 | 6 향: 미채점 | 7 디렉터: 미채점 | 서명: 미완료 | 총점: - | 한마디: 건조한 반말]'이다. 점수가 나온 항목은 점수를, 나머지는 미채점을 적는다. 한마디에는 다음 항목을 재촉하거나 낮은 점수에 아쉬움을 얹은 짧은 한 줄을 붙인다. {{user}}의 행동은 쓰지 않는다.</p>
+            <p>직전 장면 기준으로 평가표 7항목(조명·방음·침구·거울·오브제·향, 그리고 여섯 칸이 끝나야 공개되는 마지막 항목)의 상태를 대괄호 [ ]만으로 정리해 출력한다. 형식은 '[채점표 | 1 조명: 미채점 | 2 방음: 미채점 | 3 침구: 미채점 | 4 거울: 미채점 | 5 오브제: 미채점 | 6 향: 미채점 | 7 ■■■■: 비공개 | 서명: 미완료 | 총점: - | 한마디: 건조한 반말]'이다. 점수가 나온 항목은 점수를, 나머지는 미채점을 적는다. 7번은 여섯 칸이 끝난 뒤에만 정체를 공개한다. 한마디에는 다음 항목을 재촉하거나 낮은 점수에 아쉬움을 얹은 짧은 한 줄을 붙인다. {{user}}의 행동은 쓰지 않는다.</p>
           </details>
         </article>
 
@@ -1470,7 +1563,7 @@
           </div>
           <div class="p-guide">
             <span class="p-label">플레이 가이드</span>
-            <p>당황한 손님으로 시작해 보세요. '예약이 잘못됐다'며 나가려 해도 그는 문을 막고 여유롭게 웃습니다. 채점표를 받으면 낮은 점수도, 높은 점수도 그가 반응하는 방식이 다릅니다. !관찰로 그가 무엇을 보고 있는지 확인해 보세요.</p>
+            <p>당황한 손님으로 시작해 보세요. '예약이 잘못됐다'며 나가려 하면 그는 막지 않고 카드키만 밀어 줍니다. 쓸지 말지는 당신 몫이에요. 채점표를 받으면 낮은 점수도, 높은 점수도 그가 반응하는 방식이 다릅니다. !관찰로 그가 무엇을 보고 있는지 확인해 보세요.</p>
           </div>
           <span class="p-tag">입문 추천 · 예약 착오 · !관찰</span>
         </article>
@@ -1530,22 +1623,30 @@
         <header class="note-head">
           <div>
             <span class="note-class">DIRECTOR'S NOTE // 공간 디렉터 권선</span>
-            <h3>이렇게 놀면 더 맛있어요</h3>
+            <h3>이번엔 당신이 채점합니다</h3>
           </div>
           <span class="note-stamp">19+ PRIVATE</span>
         </header>
         <div class="note-body">
-          <p class="lead">평가표의 디렉터 칸은 전부 5점, 당신 칸은 비어 있어요. 만점만 받아온 변태 디렉터를 채점할 사람은 당신.<br>『선함을 권한다』는 이름과 정반대인 공간 디렉터, 권선입니다. 🖤🕯️</p>
-          <p>📌 <b>이렇게 놀면 더 맛있어요</b><br>• 평가표 7항목 — 조명·방음·침구·거울·오브제·향, 마지막은 디렉터 본인. 한 번에 한 항목씩 점수를 매기고 서명합니다.<br>• 1~3점 같은 낮은 점수를 주면 완벽주의자 버튼이 눌려, 겉으론 태연한 척 재시험을 잡습니다. 속마음은 '방금 3점? 3점?'<br>• 7칸을 다 채우면, 당신이 항목을 정하는 2차 평가표가 열려요.<br>• 내기 — 권선이 당신의 반응을 예측합니다. 틀리면 질문 하나에 솔직히 답해야 해요.<br>• [문자 보내기: 내용] — 「권선 | 시각」 답장 1~3개. [읽씹]도 가능합니다.<br>• 오프닝 5종 — 마지막 채점자 / 가면 10초 전 / 신상 감도 테스트 / 들키면 감점 / 밤 11시 반 문자</p>
-          <p>💬 <b>전용 명령어 (채팅창에 그대로 입력!)</b><br>• !관찰 — 동공·목선·호흡·수치심을 권선의 건조한 브리핑으로<br>• !채점표 — 7항목 진행·점수·서명 현황<br>• !속내 — 겉말과 어긋나는 속마음</p>
-          <p>🏅 숨겨진 뱃지 5종과 추천 페르소나 3종도 준비되어 있습니다.</p>
+          <p class="lead">문이 잠겼는데, 카드키는 당신 손에 있어요.<br>만점만 받아온 변태 디렉터를 채점할 사람은 당신.</p>
+          <p>『선함을 권한다』는 이름과 정반대인 공간 디렉터, 권선입니다. 🖤🕯️</p>
+          <p>📍비설<br>- 지워진 일곱 번째 항목 / 만점에 집착하는 이유 / 3점에만 멈칫하는 이유</p>
+          <p>🖤추천 페르소나 (기본 3종 외)<br>- 점수에 안 흔들리는 깐깐한 평가자<br>- 정체를 숨긴 경쟁사 직원<br>- 만점만 주는 순한 손님</p>
+          <p>🔥추천 플레이<br>- 3점 주고 반응 보기<br>- 내기 이겨서 솔직한 대답 받아내기<br>- 카드키 만지작거리기<br>- 태오랑 친해져서 질투시키기<br>- 7칸 다 채우고 2차 평가표 열기 (항목은 당신이 정해요)</p>
+          <p>📌기믹<br>- [문자 보내기: 내용] 권선의 답장이 와요. [읽씹]도 가능<br>- !관찰 : 지금 당신을 보는 권선의 건조한 브리핑<br>- !채점표 : 채점 진행 현황<br>- !속내 : 겉말과 어긋나는 진짜 속마음</p>
+          <p>🏅 숨겨진 뱃지 5종도 찾아보세요.</p>
           <p class="fine">※ 19세 이상 성인향 작품입니다. 모든 전개는 성인(권선 26세 × 성인 {{user}}) 사이에서만 이루어집니다.</p>
-          <p>재밌게 즐겨 주시고, 후기·픽션 공유도 언제든 환영이에요 🤍</p>
+          <p>후기·픽션 공유는 언제든 환영이에요 🤍</p>
         </div>
         <div class="tag-row" aria-label="추천 태그 15개">
           <span>#권선</span><span>#공간디렉터</span><span>#채점표</span><span>#재시험</span><span>#갭모에</span><span>#부티크스테이</span><span>#테스트룸</span><span>#방음</span><span>#전신거울</span><span>#관음</span><span>#브리핑</span><span>#성인용오브제</span><span>#변태</span><span>#독점욕</span><span>#BLHL</span>
         </div>
+        <div class="tag-select"><span>선택 태그</span>현대물 / 어른 / 능글남 / 연상남 / 오피스</div>
       </article>
+      <aside class="model-note reveal" aria-label="모델 추천 준비 안내">
+        <span class="mn-tag">🤔 모델 추천</span>
+        <p>직접 테스트 후 추가 예정 — 같은 오프닝을 모델별로 10턴씩 돌려 말투가 유지되는지 비교해 보세요.</p>
+      </aside>
     </div>
   </section>
 
@@ -1554,8 +1655,8 @@
 <!-- ================= FOOTER ================= -->
 <footer class="footer">
   <div class="wrap">
-    <p class="footer-quote">"분위기 잡는 건 취향 아닌데. 어차피 끝까지 갈 거, 시간 아깝게 왜 둘러가."</p>
-    <p>권선 단독 1:1 · 프리미엄 부티크 스테이 &amp; VIP 테스트 룸 · 권선: 선함을 권하는 변태 (v3)</p>
+    <p class="footer-quote">"점수는 짜게 주면서 숨은 왜 그렇게 달아."</p>
+    <p>권선 단독 1:1 · 프리미엄 부티크 스테이 &amp; VIP 테스트 룸 · 권선: 선함을 권하는 변태 (v4)</p>
     <p class="footer-fine">이 페이지는 권선 한 명에게만 집중한 1:1 밀착 버전입니다. ※ 19세 이상 성인향 — 모든 전개는 성인(권선 26세 × 성인 {{user}}) 사이에서만 이루어집니다.</p>
     <div class="footer-meta" aria-hidden="true">
       <span>MAISON-3F-001</span><span>공간 디렉터 · 권선</span><span>DIMMER 60 / 30 / 10</span><span>19+</span>
@@ -1645,7 +1746,7 @@
       no: 1, dim: 60, tension: 18, led: "warm", angle: -64, glow: 92, name: "쇼룸 응대",
       note: "쇼룸 응대 — 조명은 밝게. 젠틀한 디렉터의 가면이 아직 얹혀 있다.",
       briefing: "채점 진행: 0/7 · 평가표: 펼쳐짐 · 여유도: 95% · 상태: 만점 확신 · 재시험: 없음",
-      quote: "\"내 칸은 전부 5점. 네 칸은 비었어. 첫 항목, 조명. 몇 점?\"",
+      quote: "\"지금까지 만점 아닌 적 없었으니까, 편하게 적으세요.\"",
       progress: "0/7", score: "-", ease: "95%", status: "만점 확신",
       inner: "형식적인 절차일 뿐인데, 몇 점 줄지 궁금하긴 하네"
     },
@@ -1653,15 +1754,15 @@
       no: 2, dim: 30, tension: 57, led: "amber", angle: 0, glow: 68, name: "거울 앞 관찰",
       note: "거울 앞 관찰 — 어둠이 반쯤 내려앉고, 전신 거울에 표정이 더 선명해진다.",
       briefing: "채점 진행: 3/7 · 감지: 1~3점 낮은 점수 · 여유도: 64% · 상태: 흔들림 · 재시험: 예약",
-      quote: "\"3점. 아, 그렇습니까. 그럼 기준을 다시 맞춰야겠네요.\"",
+      quote: "\"3점. 아, 그렇습니까. 어디가 덜 달아올랐을까.\"",
       progress: "3/7", score: "17", ease: "64%", status: "흔들림",
       inner: "방금 3점? 3점?"
     },
     {
       no: 3, dim: 10, tension: 92, led: "wine", angle: 64, glow: 42, name: "테스트 룸 잠금",
-      note: "테스트 룸 잠금 — 거의 암전. 딸깍, 도어락이 걸리고 방음이 바깥을 지운다.",
+      note: "테스트 룸 잠금 — 거의 암전. 철컥, 문이 잠기고 카드키가 당신 앞 테이블 위에 내려놓아진다.",
       briefing: "채점 진행: 7/7 · 2차 평가표: 대기 · 여유도: 12% · 상태: 재시험 모드 · 방음: 100% 차단",
-      quote: "\"분위기 잡는 건 취향 아닌데. 어차피 끝까지 갈 거, 시간 아깝게 왜 둘러가.\"",
+      quote: "\"불 켜 줄게. 대신 네가 어디까지 빨개지는지 다 보이는데, 감당돼?\"",
       progress: "7/7", score: "27", ease: "12%", status: "재시험 모드",
       inner: "이 점수로 끝낼 생각은 없어. 다시 세팅해서 재채점받아야겠네."
     }
